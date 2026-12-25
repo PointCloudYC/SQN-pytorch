@@ -2,7 +2,7 @@
 
 [![Python 3.7](https://img.shields.io/badge/Python-3.7-blue.svg)](https://www.python.org/downloads/release/python-370/)
 [![PyTorch 1.12](https://img.shields.io/badge/PyTorch-1.12+-ee4c2c.svg)](https://pytorch.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
 **PyTorch implementation of [SQN (Semantic Query Network)](https://arxiv.org/abs/2104.04891) for weakly-supervised 3D point cloud semantic segmentation.**
 
@@ -199,4 +199,6 @@ SQN-pytorch/
 
 ## License
 
-MIT License — see [LICENSE](LICENSE).
+Original work and modifications in this repository are licensed under [MITNC-1.1 (MIT + No Capture)](LICENSE) (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`; source-available, not OSI Open Source). All text and data mining (TDM) rights under EU Directive 2019/790 Art. 4(3) and equivalent laws are reserved against Excluded Parties, while independent non-Excluded users retain ephemeral session rights under Section 2(d).
+Commits published prior to the adoption of `MITNC-1.1` remain governed by the repository's earlier MIT License.
+Upstream third-party components retain their original licenses and copyright notices; see [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
